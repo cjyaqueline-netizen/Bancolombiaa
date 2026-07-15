@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Banco Nova - Seguridad</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #e6ecf0;
+    }
+    .login-box {
+      width: 320px;
+      margin: 120px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+    h2 { color: #003366; }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #003366;
+      color: white;
+      padding: 10px;
+      border: none;
+      width: 95%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Banco Nova</h2>
+  <p>Acceso seguro</p>
+  <input type="text" placeholder="Usuario"><br>
+  <input type="password" placeholder="Contraseña"><br>
+  <button onclick="mostrarMensaje()">Iniciar sesión</button>
+</div>
+
+<script>
+function mostrarMensaje() {
+  alert("⚠️ Esto es una simulación de phishing con fines educativos.\nNunca ingreses tus datos en sitios sospechosos.");
+}
+</script>
+
+</body>
+</html>
